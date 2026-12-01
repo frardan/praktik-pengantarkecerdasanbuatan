@@ -1,4 +1,3 @@
-
 # ==========================================
 # PRAKTIK SEDERHANA ANN
 # MENGENALI ANGKA TULISAN TANGAN
